@@ -70,5 +70,11 @@
     "n": 12,
     "title": "A Little Less Scary",
     "file": "chapters/chapter-12.json"
+  },
+  {
+    "id": "chapter-13",
+    "n": 13,
+    "title": "A Life of My Own",
+    "file": "chapters/chapter-13.json"
   }
 ]

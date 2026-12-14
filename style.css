@@ -53,3 +53,13 @@
 .story .bubble.dad.message:after,.story .bubble.owner.message:after{display:none}
 
 
+
+/* Chapter 13 supporting speakers: retain existing bubble layout and typography. */
+.story .bubble.mama,.story .bubble.papa,.story .bubble.lucas,.story .bubble.unknown,.story .bubble.colleague{margin-right:auto;margin-left:5px;color:#513a2b;border-bottom-left-radius:3px}
+.story .bubble.mama{background:#dce8d4}
+.story .bubble.papa{background:#d9e5ed}
+.story .bubble.lucas{background:#ddd5d0}
+.story .bubble.unknown{background:#e5e1dd;border-color:#b6aaa2}
+.story .bubble.colleague{background:#f5ead8}
+.story .bubble.mama:after,.story .bubble.papa:after,.story .bubble.lucas:after,.story .bubble.unknown:after,.story .bubble.colleague:after{left:-6px;clip-path:polygon(100% 0,0 100%,100% 100%)}
+.story .bubble.mama.message:after,.story .bubble.papa.message:after,.story .bubble.lucas.message:after,.story .bubble.unknown.message:after,.story .bubble.colleague.message:after{display:none}
