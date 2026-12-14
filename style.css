@@ -63,3 +63,26 @@
 .story .bubble.colleague{background:#f5ead8}
 .story .bubble.mama:after,.story .bubble.papa:after,.story .bubble.lucas:after,.story .bubble.unknown:after,.story .bubble.colleague:after{left:-6px;clip-path:polygon(100% 0,0 100%,100% 100%)}
 .story .bubble.mama.message:after,.story .bubble.papa.message:after,.story .bubble.lucas.message:after,.story .bubble.unknown.message:after,.story .bubble.colleague.message:after{display:none}
+
+/* Chapter 15 supporting voices; existing layout retained. */
+.story .bubble.sophie{margin-right:auto;margin-left:5px;background:#e9e2c5;color:#513a2b;border-bottom-left-radius:3px}
+.story .bubble.sophie:after{left:-6px;clip-path:polygon(100% 0,0 100%,100% 100%)}
+.story .bubble.sophie.message:after{display:none}
+.story .bubble.dubois{margin-right:auto;margin-left:5px;background:#f5ead8;color:#513a2b;border-bottom-left-radius:3px}
+.story .bubble.dubois:after{left:-6px;clip-path:polygon(100% 0,0 100%,100% 100%)}
+.story .bubble.dubois.message:after{display:none}
+.story .bubble.gabriel{margin-right:auto;margin-left:5px;background:#dce7d0;color:#513a2b;border-bottom-left-radius:3px}
+.story .bubble.gabriel:after{left:-6px;clip-path:polygon(100% 0,0 100%,100% 100%)}
+.story .bubble.gabriel.message:after{display:none}
+.story .bubble.nathan{margin-right:auto;margin-left:5px;background:#d9e5ed;color:#513a2b;border-bottom-left-radius:3px}
+.story .bubble.nathan:after{left:-6px;clip-path:polygon(100% 0,0 100%,100% 100%)}
+.story .bubble.nathan.message:after{display:none}
+.story .bubble.camille{margin-right:auto;margin-left:5px;background:#e9d9d4;color:#513a2b;border-bottom-left-radius:3px}
+.story .bubble.camille:after{left:-6px;clip-path:polygon(100% 0,0 100%,100% 100%)}
+.story .bubble.camille.message:after{display:none}
+.story .bubble.nina{margin-right:auto;margin-left:5px;background:#ebd8e6;color:#513a2b;border-bottom-left-radius:3px}
+.story .bubble.nina:after{left:-6px;clip-path:polygon(100% 0,0 100%,100% 100%)}
+.story .bubble.nina.message:after{display:none}
+.story .bubble.isabelle{margin-right:auto;margin-left:5px;background:#d9dedb;color:#513a2b;border-bottom-left-radius:3px}
+.story .bubble.isabelle:after{left:-6px;clip-path:polygon(100% 0,0 100%,100% 100%)}
+.story .bubble.isabelle.message:after{display:none}

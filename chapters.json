@@ -82,5 +82,11 @@
     "n": 14,
     "title": "A Minor Distraction",
     "file": "chapters/chapter-14.json"
+  },
+  {
+    "id": "chapter-15",
+    "n": 15,
+    "title": "Behind the Counter",
+    "file": "chapters/chapter-15.json"
   }
 ]
