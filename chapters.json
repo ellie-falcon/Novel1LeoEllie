@@ -76,5 +76,11 @@
     "n": 13,
     "title": "A Life of My Own",
     "file": "chapters/chapter-13.json"
+  },
+  {
+    "id": "chapter-14",
+    "n": 14,
+    "title": "A Minor Distraction",
+    "file": "chapters/chapter-14.json"
   }
 ]
