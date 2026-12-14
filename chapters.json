@@ -52,5 +52,17 @@
     "n": 9,
     "title": "Moral Support",
     "file": "chapters/chapter-09.json"
+  },
+  {
+    "id": "chapter-10",
+    "n": 10,
+    "title": "No Strings Attached",
+    "file": "chapters/chapter-10.json"
+  },
+  {
+    "id": "chapter-11",
+    "n": 11,
+    "title": "Picture Perfect",
+    "file": "chapters/chapter-11.json"
   }
 ]
