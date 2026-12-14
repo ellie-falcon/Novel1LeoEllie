@@ -64,5 +64,11 @@
     "n": 11,
     "title": "Picture Perfect",
     "file": "chapters/chapter-11.json"
+  },
+  {
+    "id": "chapter-12",
+    "n": 12,
+    "title": "A Little Less Scary",
+    "file": "chapters/chapter-12.json"
   }
 ]
