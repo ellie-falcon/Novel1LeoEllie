@@ -88,5 +88,11 @@
     "n": 15,
     "title": "Behind the Counter",
     "file": "chapters/chapter-15.json"
+  },
+  {
+    "id": "chapter-16",
+    "n": 16,
+    "title": "The December Rush",
+    "file": "chapters/chapter-16.json"
   }
 ]
