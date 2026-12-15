@@ -94,5 +94,11 @@
     "n": 16,
     "title": "The December Rush",
     "file": "chapters/chapter-16.json"
+  },
+  {
+    "id": "chapter-17",
+    "n": 17,
+    "title": "The Art of Giving",
+    "file": "chapters/chapter-17.json"
   }
 ]
