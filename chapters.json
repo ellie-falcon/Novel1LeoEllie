@@ -100,5 +100,11 @@
     "n": 17,
     "title": "The Art of Giving",
     "file": "chapters/chapter-17.json"
+  },
+  {
+    "id": "chapter-18",
+    "n": 18,
+    "title": "Something Thoughtful",
+    "file": "chapters/chapter-18.json"
   }
 ]
