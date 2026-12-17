@@ -172,5 +172,11 @@
     "n": 29,
     "title": "The Art of Being Subtle",
     "file": "chapters/chapter-29.json"
+  },
+  {
+    "id": "chapter-30",
+    "n": 30,
+    "title": "With Someone in Mind",
+    "file": "chapters/chapter-30.json"
   }
 ]
