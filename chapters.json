@@ -148,5 +148,11 @@
     "n": 25,
     "title": "More Than a Project",
     "file": "chapters/chapter-25.json"
+  },
+  {
+    "id": "chapter-26",
+    "n": 26,
+    "title": "Between the Lines",
+    "file": "chapters/chapter-26.json"
   }
 ]
