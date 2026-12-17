@@ -130,5 +130,11 @@
     "n": 22,
     "title": "A Different Kind of Countdown",
     "file": "chapters/chapter-22.json"
+  },
+  {
+    "id": "chapter-23",
+    "n": 23,
+    "title": "Between the Shelves",
+    "file": "chapters/chapter-23.json"
   }
 ]
