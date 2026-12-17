@@ -112,5 +112,11 @@
     "n": 19,
     "title": "An Unexpected Invitation",
     "file": "chapters/chapter-19.json"
+  },
+  {
+    "id": "chapter-20",
+    "n": 20,
+    "title": "A Place at the Table",
+    "file": "chapters/chapter-20.json"
   }
 ]
