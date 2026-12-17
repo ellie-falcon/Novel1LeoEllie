@@ -166,5 +166,11 @@
     "n": 28,
     "title": "No Particular Hurry",
     "file": "chapters/chapter-28.json"
+  },
+  {
+    "id": "chapter-29",
+    "n": 29,
+    "title": "The Art of Being Subtle",
+    "file": "chapters/chapter-29.json"
   }
 ]
