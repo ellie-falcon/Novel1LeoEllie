@@ -160,5 +160,11 @@
     "n": 27,
     "title": "Making Time",
     "file": "chapters/chapter-27.json"
+  },
+  {
+    "id": "chapter-28",
+    "n": 28,
+    "title": "No Particular Hurry",
+    "file": "chapters/chapter-28.json"
   }
 ]
