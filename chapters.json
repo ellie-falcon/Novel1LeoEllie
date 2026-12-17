@@ -106,5 +106,11 @@
     "n": 18,
     "title": "Something Thoughtful",
     "file": "chapters/chapter-18.json"
+  },
+  {
+    "id": "chapter-19",
+    "n": 19,
+    "title": "An Unexpected Invitation",
+    "file": "chapters/chapter-19.json"
   }
 ]
