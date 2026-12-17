@@ -136,5 +136,11 @@
     "n": 23,
     "title": "Between the Shelves",
     "file": "chapters/chapter-23.json"
+  },
+  {
+    "id": "chapter-24",
+    "n": 24,
+    "title": "The Things We Keep",
+    "file": "chapters/chapter-24.json"
   }
 ]
