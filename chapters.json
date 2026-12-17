@@ -142,5 +142,11 @@
     "n": 24,
     "title": "The Things We Keep",
     "file": "chapters/chapter-24.json"
+  },
+  {
+    "id": "chapter-25",
+    "n": 25,
+    "title": "More Than a Project",
+    "file": "chapters/chapter-25.json"
   }
 ]
