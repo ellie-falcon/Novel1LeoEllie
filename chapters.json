@@ -154,5 +154,11 @@
     "n": 26,
     "title": "Between the Lines",
     "file": "chapters/chapter-26.json"
+  },
+  {
+    "id": "chapter-27",
+    "n": 27,
+    "title": "Making Time",
+    "file": "chapters/chapter-27.json"
   }
 ]
