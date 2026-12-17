@@ -118,5 +118,11 @@
     "n": 20,
     "title": "A Place at the Table",
     "file": "chapters/chapter-20.json"
+  },
+  {
+    "id": "chapter-21",
+    "n": 21,
+    "title": "No Particular Reason",
+    "file": "chapters/chapter-21.json"
   }
 ]
