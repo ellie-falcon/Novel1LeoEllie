@@ -178,5 +178,11 @@
     "n": 30,
     "title": "With Someone in Mind",
     "file": "chapters/chapter-30.json"
+  },
+  {
+    "id": "chapter-31",
+    "n": 31,
+    "title": "Something Sweet",
+    "file": "chapters/chapter-31.json"
   }
 ]
